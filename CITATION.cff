@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "BW-CFLP-PRISM: Exact Johnson-Potential Min-Cost Flow Transportation, Lagrangian Dual Ascent and Memetic Path-Relinking Across All 120 Official CFLP Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-26
+license: CC-BY-4.0
+url: https://github.com/c1theo/BW-CFLP-PRISM
